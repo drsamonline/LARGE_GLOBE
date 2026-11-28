@@ -53,12 +53,13 @@
     "Claim": "A confinement scheme"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/15-minute_city",
      "https://en.wikipedia.org/wiki/Urban_planning",
      "https://en.wikipedia.org/wiki/Conspiracy_theory",
-     "https://en.wikipedia.org/wiki/Walkability"
+     "https://en.wikipedia.org/wiki/Walkability",
+     "https://doi.org/10.3390/smartcities4010006"
     ]
    },
    "last_reviewed": "2026-11-23",
@@ -882,12 +883,13 @@
     "Not": "Possession, or a second self"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/Alien_hand_syndrome",
      "https://en.wikipedia.org/wiki/Corpus_callosum",
      "https://en.wikipedia.org/wiki/Split-brain",
-     "https://en.wikipedia.org/wiki/Sense_of_agency"
+     "https://en.wikipedia.org/wiki/Sense_of_agency",
+     "https://doi.org/10.1212/WNL.42.1.19"
     ]
    },
    "last_reviewed": "2026-11-23",
