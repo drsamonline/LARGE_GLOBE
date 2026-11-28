@@ -1426,12 +1426,13 @@
     "Complexity": "Unmatched for a millennium"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/Antikythera_mechanism",
      "https://en.wikipedia.org/wiki/Antikythera_shipwreck",
      "https://en.wikipedia.org/wiki/Gear",
-     "https://en.wikipedia.org/wiki/Astronomical_clock"
+     "https://en.wikipedia.org/wiki/Astronomical_clock",
+     "https://doi.org/10.1038/nature05357"
     ]
    },
    "last_reviewed": "2026-11-23",
@@ -23053,12 +23054,13 @@
     "Declassified": "From 2010"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/Project_Azorian",
      "https://en.wikipedia.org/wiki/Soviet_submarine_K-129_(1960)",
      "https://en.wikipedia.org/wiki/Glomar_response",
-     "https://en.wikipedia.org/wiki/Central_Intelligence_Agency"
+     "https://en.wikipedia.org/wiki/Central_Intelligence_Agency",
+     "https://nsarchive2.gwu.edu/nukevault/ebb305/"
     ]
    },
    "last_reviewed": "2026-11-23",
