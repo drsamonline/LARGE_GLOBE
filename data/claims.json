@@ -14109,12 +14109,13 @@
     "Strong claims": "Largely withdrawn"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/Implicit-association_test",
      "https://en.wikipedia.org/wiki/Implicit_stereotype",
      "https://en.wikipedia.org/wiki/Repeatability",
-     "https://en.wikipedia.org/wiki/Replication_crisis"
+     "https://en.wikipedia.org/wiki/Replication_crisis",
+     "https://doi.org/10.1037/a0032734"
     ]
    },
    "last_reviewed": "2026-11-23",
@@ -27159,12 +27160,13 @@
     "Meta-analysis": "Small, variable effects"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/Stereotype_threat",
      "https://en.wikipedia.org/wiki/Replication_crisis",
      "https://en.wikipedia.org/wiki/Claude_Steele",
-     "https://en.wikipedia.org/wiki/Preregistration_(science)"
+     "https://en.wikipedia.org/wiki/Preregistration_(science)",
+     "https://doi.org/10.1016/j.jsp.2014.10.002"
     ]
    },
    "last_reviewed": "2026-11-23",
