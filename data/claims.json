@@ -19464,12 +19464,13 @@
     "Prize": "Millennium Prize"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness",
      "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations",
      "https://en.wikipedia.org/wiki/Turbulence",
-     "https://en.wikipedia.org/wiki/Millennium_Prize_Problems"
+     "https://en.wikipedia.org/wiki/Millennium_Prize_Problems",
+     "https://www.claymath.org/millennium/navier-stokes-equation/"
     ]
    },
    "last_reviewed": "2026-11-23",
@@ -20942,12 +20943,13 @@
     "Prize": "Millennium Prize"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/P_versus_NP_problem",
      "https://en.wikipedia.org/wiki/Complexity_class",
      "https://en.wikipedia.org/wiki/Millennium_Prize_Problems",
-     "https://en.wikipedia.org/wiki/Cook%E2%80%93Levin_theorem"
+     "https://en.wikipedia.org/wiki/Cook%E2%80%93Levin_theorem",
+     "https://www.claymath.org/millennium/p-vs-np/"
     ]
    },
    "last_reviewed": "2026-11-23",
