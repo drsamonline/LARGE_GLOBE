@@ -10678,12 +10678,13 @@
     "Cause": "Unsettled; environmental by default"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/Flynn_effect",
      "https://en.wikipedia.org/wiki/Intelligence_quotient",
      "https://en.wikipedia.org/wiki/Heritability_of_IQ",
-     "https://en.wikipedia.org/wiki/G_factor_(psychometrics)"
+     "https://en.wikipedia.org/wiki/G_factor_(psychometrics)",
+     "https://doi.org/10.1037/0033-2909.101.2.171"
     ]
    },
    "last_reviewed": "2026-11-23",
@@ -29872,12 +29873,13 @@
     "Trials": "Mixed"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/Alzheimer%27s_disease",
      "https://en.wikipedia.org/wiki/Insulin_resistance",
      "https://en.wikipedia.org/wiki/Diabetes",
-     "https://en.wikipedia.org/wiki/Intranasal_insulin"
+     "https://en.wikipedia.org/wiki/Intranasal_insulin",
+     "https://doi.org/10.1177/193229680800200619"
     ]
    },
    "last_reviewed": "2026-11-23",
