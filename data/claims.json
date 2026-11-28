@@ -13143,12 +13143,13 @@
     "Case definition": "Inconsistent between studies"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/Havana_syndrome",
      "https://en.wikipedia.org/wiki/Mass_psychogenic_illness",
      "https://en.wikipedia.org/wiki/Directed-energy_weapon",
-     "https://en.wikipedia.org/wiki/Microwave_auditory_effect"
+     "https://en.wikipedia.org/wiki/Microwave_auditory_effect",
+     "https://doi.org/10.17226/25889"
     ]
    },
    "last_reviewed": "2026-11-23",
@@ -18954,12 +18955,13 @@
     "Field": "Geometry and analysis"
    },
    "sources": {
-    "count": 4,
+    "count": 5,
     "urls": [
      "https://en.wikipedia.org/wiki/Moving_sofa_problem",
      "https://en.wikipedia.org/wiki/Joseph_Gerver",
      "https://en.wikipedia.org/wiki/Optimization_problem",
-     "https://en.wikipedia.org/wiki/Recreational_mathematics"
+     "https://en.wikipedia.org/wiki/Recreational_mathematics",
+     "https://arxiv.org/abs/2411.19826"
     ]
    },
    "last_reviewed": "2026-11-23",
