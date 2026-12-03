@@ -2,6 +2,12 @@
 
 # The Larger World Archive
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="LARGE_GLOBE — A sourced reference library of hidden-world claims — the larger globe, the flat disc, the hollow shell, the ice wall, the inner sun, the sea beneath the sea — plus the giants, dragons, cryptids, aliens and secret societies that are said to live in them." width="100%">
+</p>
+<!-- visual:end -->
+
 **The world is larger than the map ends.**
 
 A sourced reference library of hidden-world claims — the larger globe, the flat disc, the hollow shell, the ice wall, the inner sun, the sea beneath the sea — plus the giants, dragons, cryptids, aliens and secret societies that are said to live in them. Every claim is attributed to the person who made it, every source is linked, and every test is shown next to the thing it tested.
